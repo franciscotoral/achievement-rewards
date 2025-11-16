@@ -1,0 +1,5 @@
+{
+  "name": "Achievement Rewards",
+  "description": "An application for users to log their achievements, earn points, and redeem them for real-world gifts sent to their address.",
+  "requestFramePermissions": []
+}
